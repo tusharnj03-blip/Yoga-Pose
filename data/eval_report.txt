@@ -1,0 +1,23 @@
+Yoga Pose AI — Evaluation Report
+==================================================
+Test Loss     : 0.384789
+Test Accuracy : 82.98%
+Epochs trained: 84
+Classes       : 8
+==================================================
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+              chair       0.83      0.91      0.87        11
+              cobra       0.75      0.75      0.75         4
+            downdog       1.00      0.50      0.67         4
+           mountain       1.00      1.00      1.00         8
+seated_forward_bend       0.86      1.00      0.92        12
+               tree       0.00      0.00      0.00         3
+           triangle       1.00      0.50      0.67         2
+            warrior       0.60      1.00      0.75         3
+
+           accuracy                           0.83        47
+          macro avg       0.76      0.71      0.70        47
+       weighted avg       0.81      0.83      0.81        47
